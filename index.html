@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominant — Skills Navigator</title>
+<meta name="description" content="Dominant-dev — full-stack engineer. Automation, integrations and AI agents, grouped by domain.">
+<meta property="og:title" content="Dominant — Skills Navigator">
+<meta property="og:description" content="Automation, integrations and AI agents. Paste a problem, get a shipped tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="hero">
+    <div class="hero-in">
+      <div class="kicker"><span class="blink">▍</span> dominant-dev ~ portfolio</div>
+      <h1 id="brand">DOMINANT</h1>
+      <p class="lede" id="intro"></p>
+      <p class="motto" id="motto"></p>
+      <div class="hero-cta">
+        <a class="btn" id="ghLink" target="_blank" rel="noopener">GitHub profile →</a>
+        <button class="btn ghost" id="copyAll" title="Copy clone-all">clone everything</button>
+      </div>
+    </div>
+    <div class="hero-grid" aria-hidden="true"></div>
+  </header>
+
+  <nav class="catnav" id="catnav"></nav>
+
+  <div class="toolbar">
+    <input id="search" type="text" placeholder="filter projects, tech, keywords…" autocomplete="off" spellcheck="false">
+    <span class="count" id="count"></span>
+  </div>
+
+  <main id="main"></main>
+
+  <footer class="foot">
+    <span>© <span id="yr"></span> Oleksandr Bilov · <span id="footMotto"></span></span>
+    <a id="footGh" target="_blank" rel="noopener">github.com/Dominant-dev</a>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
